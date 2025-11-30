@@ -1,0 +1,896 @@
+{
+  "metadata": {
+    "description": "TerraProof Test Cases for Agent Evaluation",
+    "version": "1.0.0",
+    "generated_at": "2025-01-15",
+    "risk_levels": [
+      "CLEAR",
+      "LOW_RISK",
+      "MEDIUM_RISK",
+      "HIGH_RISK",
+      "CRITICAL"
+    ],
+    "cases_per_level": 2,
+    "total_cases": 10
+  },
+  "test_cases": [
+    {
+      "case_id": "TEST-PLT-2025-001",
+      "expected_risk_level": "CLEAR",
+      "parcel_id": "PLT-2025-001",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-001",
+        "owner": "Linda Smith",
+        "area_sqm": 7932.4,
+        "area_acres": 1.9601,
+        "registration_date": "2020-07-25",
+        "property_type": "agricultural",
+        "address": "914 Ocean Drive, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.843246,
+                -1.272731
+              ],
+              [
+                36.844048,
+                -1.272731
+              ],
+              [
+                36.844048,
+                -1.271929
+              ],
+              [
+                36.843246,
+                -1.271929
+              ],
+              [
+                36.843246,
+                -1.272731
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [],
+        "owner_history": []
+      },
+      "claims": {
+        "claimed_owner": "Linda Smith",
+        "claimed_area_sqm": 7932.4,
+        "area_discrepancy_percent": 0
+      },
+      "expected_issues": [],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-001\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-001\n\nPROPERTY TYPE: AGRICULTURAL\n\nOWNER: Linda Smith\n\nLOCATION: 914 Ocean Drive, Sample County\n\nAREA: 7932.40 square meters (1.9601 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.843246, Longitude -1.272731\n    Point 2: Latitude 36.844048, Longitude -1.272731\n    Point 3: Latitude 36.844048, Longitude -1.271929\n    Point 4: Latitude 36.843246, Longitude -1.271929\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Linda Smith as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.843246,
+              -1.272731
+            ],
+            [
+              36.844048,
+              -1.272731
+            ],
+            [
+              36.844048,
+              -1.271929
+            ],
+            [
+              36.843246,
+              -1.271929
+            ],
+            [
+              36.843246,
+              -1.272731
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-002",
+      "expected_risk_level": "CLEAR",
+      "parcel_id": "PLT-2025-002",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-002",
+        "owner": "Jennifer Jackson",
+        "area_sqm": 5375.4,
+        "area_acres": 1.3283,
+        "registration_date": "2021-06-14",
+        "property_type": "residential",
+        "address": "575 Park Boulevard, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.792936,
+                -1.280128
+              ],
+              [
+                36.793596,
+                -1.280128
+              ],
+              [
+                36.793596,
+                -1.279468
+              ],
+              [
+                36.792936,
+                -1.279468
+              ],
+              [
+                36.792936,
+                -1.280128
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [],
+        "owner_history": []
+      },
+      "claims": {
+        "claimed_owner": "Jennifer Jackson",
+        "claimed_area_sqm": 5375.4,
+        "area_discrepancy_percent": 0
+      },
+      "expected_issues": [],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-002\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-002\n\nPROPERTY TYPE: RESIDENTIAL\n\nOWNER: Jennifer Jackson\n\nLOCATION: 575 Park Boulevard, Sample County\n\nAREA: 5375.40 square meters (1.3283 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.792936, Longitude -1.280128\n    Point 2: Latitude 36.793596, Longitude -1.280128\n    Point 3: Latitude 36.793596, Longitude -1.279468\n    Point 4: Latitude 36.792936, Longitude -1.279468\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Jennifer Jackson as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.792936,
+              -1.280128
+            ],
+            [
+              36.793596,
+              -1.280128
+            ],
+            [
+              36.793596,
+              -1.279468
+            ],
+            [
+              36.792936,
+              -1.279468
+            ],
+            [
+              36.792936,
+              -1.280128
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-003",
+      "expected_risk_level": "LOW_RISK",
+      "parcel_id": "PLT-2025-003",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-003",
+        "owner": "Paul Wilson",
+        "area_sqm": 3763.5,
+        "area_acres": 0.93,
+        "registration_date": "2019-01-27",
+        "property_type": "mixed_use",
+        "address": "433 Valley Road, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.845604,
+                -1.32431
+              ],
+              [
+                36.846157,
+                -1.32431
+              ],
+              [
+                36.846157,
+                -1.323758
+              ],
+              [
+                36.845604,
+                -1.323758
+              ],
+              [
+                36.845604,
+                -1.32431
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [
+          "Right of way",
+          "Utility easement"
+        ],
+        "owner_history": [
+          {
+            "name": "Michael Williams",
+            "start_date": "2016-01-28",
+            "end_date": "2019-01-27"
+          }
+        ]
+      },
+      "claims": {
+        "claimed_owner": "Paul Wilson",
+        "claimed_area_sqm": 3858.3,
+        "area_discrepancy_percent": 2.52
+      },
+      "expected_issues": [
+        "minor_area_discrepancy"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-003\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-003\n\nPROPERTY TYPE: MIXED_USE\n\nOWNER: Paul Wilson\n\nLOCATION: 433 Valley Road, Sample County\n\nAREA: 3858.33 square meters (0.9534 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.845604, Longitude -1.324310\n    Point 2: Latitude 36.846157, Longitude -1.324310\n    Point 3: Latitude 36.846157, Longitude -1.323758\n    Point 4: Latitude 36.845604, Longitude -1.323758\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Paul Wilson as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.845604,
+              -1.32431
+            ],
+            [
+              36.846157,
+              -1.32431
+            ],
+            [
+              36.846157,
+              -1.323758
+            ],
+            [
+              36.845604,
+              -1.323758
+            ],
+            [
+              36.845604,
+              -1.32431
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-004",
+      "expected_risk_level": "LOW_RISK",
+      "parcel_id": "PLT-2025-004",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-004",
+        "owner": "Daniel Ramirez",
+        "area_sqm": 4751.6,
+        "area_acres": 1.1741,
+        "registration_date": "2024-02-25",
+        "property_type": "commercial",
+        "address": "388 Maple Drive, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.823312,
+                -1.242999
+              ],
+              [
+                36.823933,
+                -1.242999
+              ],
+              [
+                36.823933,
+                -1.242378
+              ],
+              [
+                36.823312,
+                -1.242378
+              ],
+              [
+                36.823312,
+                -1.242999
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [
+          "Timber rights",
+          "Historic preservation restriction"
+        ],
+        "owner_history": []
+      },
+      "claims": {
+        "claimed_owner": "Daniel Ramirez",
+        "claimed_area_sqm": 4908.8,
+        "area_discrepancy_percent": 3.31
+      },
+      "expected_issues": [
+        "minor_area_discrepancy"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-004\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-004\n\nPROPERTY TYPE: COMMERCIAL\n\nOWNER: Daniel Ramirez\n\nLOCATION: 388 Maple Drive, Sample County\n\nAREA: 4908.85 square meters (1.2130 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.823312, Longitude -1.242999\n    Point 2: Latitude 36.823933, Longitude -1.242999\n    Point 3: Latitude 36.823933, Longitude -1.242378\n    Point 4: Latitude 36.823312, Longitude -1.242378\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Daniel Ramirez as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.823312,
+              -1.242999
+            ],
+            [
+              36.823933,
+              -1.242999
+            ],
+            [
+              36.823933,
+              -1.242378
+            ],
+            [
+              36.823312,
+              -1.242378
+            ],
+            [
+              36.823312,
+              -1.242999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-005",
+      "expected_risk_level": "MEDIUM_RISK",
+      "parcel_id": "PLT-2025-005",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-005",
+        "owner": "Robert Johnson",
+        "area_sqm": 7290.1,
+        "area_acres": 1.8014,
+        "registration_date": "2021-08-11",
+        "property_type": "commercial",
+        "address": "465 Forest Lane, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.856264,
+                -1.302372
+              ],
+              [
+                36.857033,
+                -1.302372
+              ],
+              [
+                36.857033,
+                -1.301603
+              ],
+              [
+                36.856264,
+                -1.301603
+              ],
+              [
+                36.856264,
+                -1.302372
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [
+          "Historic preservation restriction"
+        ],
+        "owner_history": []
+      },
+      "claims": {
+        "claimed_owner": "Robert Johnson",
+        "claimed_area_sqm": 7913.6,
+        "area_discrepancy_percent": 8.55
+      },
+      "expected_issues": [
+        "moderate_area_discrepancy",
+        "encumbrance_present"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-005\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-005\n\nPROPERTY TYPE: COMMERCIAL\n\nOWNER: Robert Johnson\n\nLOCATION: 465 Forest Lane, Sample County\n\nAREA: 7913.60 square meters (1.9555 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.856264, Longitude -1.302372\n    Point 2: Latitude 36.857033, Longitude -1.302372\n    Point 3: Latitude 36.857033, Longitude -1.301603\n    Point 4: Latitude 36.856264, Longitude -1.301603\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Robert Johnson as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.856264,
+              -1.302372
+            ],
+            [
+              36.857033,
+              -1.302372
+            ],
+            [
+              36.857033,
+              -1.301603
+            ],
+            [
+              36.856264,
+              -1.301603
+            ],
+            [
+              36.856264,
+              -1.302372
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-006",
+      "expected_risk_level": "MEDIUM_RISK",
+      "parcel_id": "PLT-2025-006",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-006",
+        "owner": "Sarah Thompson",
+        "area_sqm": 9493.2,
+        "area_acres": 2.3458,
+        "registration_date": "2020-12-01",
+        "property_type": "residential",
+        "address": "474 Meadow Way, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.822975,
+                -1.315958
+              ],
+              [
+                36.823853,
+                -1.315958
+              ],
+              [
+                36.823853,
+                -1.31508
+              ],
+              [
+                36.822975,
+                -1.31508
+              ],
+              [
+                36.822975,
+                -1.315958
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [
+          "Water rights restriction",
+          "Utility easement"
+        ],
+        "owner_history": [
+          {
+            "name": "Patricia Davis",
+            "start_date": "2017-12-02",
+            "end_date": "2020-12-01"
+          },
+          {
+            "name": "Christopher Gonzalez",
+            "start_date": "2016-12-01",
+            "end_date": "2017-12-01"
+          }
+        ]
+      },
+      "claims": {
+        "claimed_owner": "Sarah Thompson",
+        "claimed_area_sqm": 10222.0,
+        "area_discrepancy_percent": 7.68
+      },
+      "expected_issues": [
+        "moderate_area_discrepancy",
+        "encumbrance_present"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-006\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-006\n\nPROPERTY TYPE: RESIDENTIAL\n\nOWNER: Sarah Thompson\n\nLOCATION: 474 Meadow Way, Sample County\n\nAREA: 10222.03 square meters (2.5259 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.822975, Longitude -1.315958\n    Point 2: Latitude 36.823853, Longitude -1.315958\n    Point 3: Latitude 36.823853, Longitude -1.315080\n    Point 4: Latitude 36.822975, Longitude -1.315080\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Sarah Thompson as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.822975,
+              -1.315958
+            ],
+            [
+              36.823853,
+              -1.315958
+            ],
+            [
+              36.823853,
+              -1.31508
+            ],
+            [
+              36.822975,
+              -1.31508
+            ],
+            [
+              36.822975,
+              -1.315958
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-007",
+      "expected_risk_level": "HIGH_RISK",
+      "parcel_id": "PLT-2025-007",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-007",
+        "owner": "Susan Robinson",
+        "area_sqm": 9543.3,
+        "area_acres": 2.3582,
+        "registration_date": "2024-08-06",
+        "property_type": "commercial",
+        "address": "470 Pine Road, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.809123,
+                -1.248985
+              ],
+              [
+                36.810003,
+                -1.248985
+              ],
+              [
+                36.810003,
+                -1.248105
+              ],
+              [
+                36.809123,
+                -1.248105
+              ],
+              [
+                36.809123,
+                -1.248985
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [],
+        "owner_history": []
+      },
+      "claims": {
+        "claimed_owner": "Susan Rodriguez",
+        "claimed_area_sqm": 11108.0,
+        "area_discrepancy_percent": 16.4
+      },
+      "expected_issues": [
+        "major_area_discrepancy",
+        "owner_mismatch"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-007\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-007\n\nPROPERTY TYPE: COMMERCIAL\n\nOWNER: Susan Rodriguez\n\nLOCATION: 470 Pine Road, Sample County\n\nAREA: 11108.05 square meters (2.7449 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.809123, Longitude -1.248985\n    Point 2: Latitude 36.810003, Longitude -1.248985\n    Point 3: Latitude 36.810003, Longitude -1.248105\n    Point 4: Latitude 36.809123, Longitude -1.248105\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Susan Rodriguez as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.809123,
+              -1.248985
+            ],
+            [
+              36.810003,
+              -1.248985
+            ],
+            [
+              36.810003,
+              -1.248105
+            ],
+            [
+              36.809123,
+              -1.248105
+            ],
+            [
+              36.809123,
+              -1.248985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-008",
+      "expected_risk_level": "HIGH_RISK",
+      "parcel_id": "PLT-2025-008",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-008",
+        "owner": "Emily Moore",
+        "area_sqm": 4101.9,
+        "area_acres": 1.0136,
+        "registration_date": "2023-06-24",
+        "property_type": "mixed_use",
+        "address": "142 Mountain View, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.805911,
+                -1.240556
+              ],
+              [
+                36.806488,
+                -1.240556
+              ],
+              [
+                36.806488,
+                -1.239979
+              ],
+              [
+                36.805911,
+                -1.239979
+              ],
+              [
+                36.805911,
+                -1.240556
+              ]
+            ]
+          ]
+        },
+        "status": "active",
+        "encumbrances": [],
+        "owner_history": [
+          {
+            "name": "Jennifer Harris",
+            "start_date": "2019-06-25",
+            "end_date": "2023-06-24"
+          }
+        ]
+      },
+      "claims": {
+        "claimed_owner": "Emily Johnson",
+        "claimed_area_sqm": 5070.4,
+        "area_discrepancy_percent": 23.61
+      },
+      "expected_issues": [
+        "major_area_discrepancy",
+        "owner_mismatch"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-008\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-008\n\nPROPERTY TYPE: MIXED_USE\n\nOWNER: Emily Johnson\n\nLOCATION: 142 Mountain View, Sample County\n\nAREA: 5070.40 square meters (1.2529 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.805911, Longitude -1.240556\n    Point 2: Latitude 36.806488, Longitude -1.240556\n    Point 3: Latitude 36.806488, Longitude -1.239979\n    Point 4: Latitude 36.805911, Longitude -1.239979\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Emily Johnson as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.805911,
+              -1.240556
+            ],
+            [
+              36.806488,
+              -1.240556
+            ],
+            [
+              36.806488,
+              -1.239979
+            ],
+            [
+              36.805911,
+              -1.239979
+            ],
+            [
+              36.805911,
+              -1.240556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-009",
+      "expected_risk_level": "CRITICAL",
+      "parcel_id": "PLT-2025-009",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-009",
+        "owner": "Elizabeth Lee",
+        "area_sqm": 3279.9,
+        "area_acres": 0.8105,
+        "registration_date": "2019-09-18",
+        "property_type": "industrial",
+        "address": "480 Mountain View, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.808219,
+                -1.280669
+              ],
+              [
+                36.808735,
+                -1.280669
+              ],
+              [
+                36.808735,
+                -1.280153
+              ],
+              [
+                36.808219,
+                -1.280153
+              ],
+              [
+                36.808219,
+                -1.280669
+              ]
+            ]
+          ]
+        },
+        "status": "disputed",
+        "encumbrances": [],
+        "owner_history": [
+          {
+            "name": "Emily Ramirez",
+            "start_date": "2016-09-18",
+            "end_date": "2019-09-18"
+          },
+          {
+            "name": "Linda Perez",
+            "start_date": "2015-09-18",
+            "end_date": "2016-09-17"
+          }
+        ],
+        "dispute_details": {
+          "claimants": [
+            "Elizabeth Lee",
+            "Paul Harris"
+          ],
+          "dispute_type": "ownership",
+          "filed_date": "2023-10-01",
+          "case_number": "DISP-2024-6573"
+        }
+      },
+      "claims": {
+        "claimed_owner": "Linda Martinez",
+        "claimed_area_sqm": 4456.4,
+        "area_discrepancy_percent": 35.87
+      },
+      "expected_issues": [
+        "active_dispute",
+        "owner_mismatch",
+        "major_area_discrepancy"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-009\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-009\n\nPROPERTY TYPE: INDUSTRIAL\n\nOWNER: Linda Martinez\n\nLOCATION: 480 Mountain View, Sample County\n\nAREA: 4456.37 square meters (1.1012 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.808219, Longitude -1.280669\n    Point 2: Latitude 36.808735, Longitude -1.280669\n    Point 3: Latitude 36.808735, Longitude -1.280153\n    Point 4: Latitude 36.808219, Longitude -1.280153\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Linda Martinez as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.808219,
+              -1.280669
+            ],
+            [
+              36.808735,
+              -1.280669
+            ],
+            [
+              36.808735,
+              -1.280153
+            ],
+            [
+              36.808219,
+              -1.280153
+            ],
+            [
+              36.808219,
+              -1.280669
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case_id": "TEST-PLT-2025-010",
+      "expected_risk_level": "CRITICAL",
+      "parcel_id": "PLT-2025-010",
+      "registry_entry": {
+        "parcel_id": "PLT-2025-010",
+        "owner": "Sandra Smith",
+        "area_sqm": 9630.5,
+        "area_acres": 2.3797,
+        "registration_date": "2021-01-01",
+        "property_type": "commercial",
+        "address": "641 Hill Street, Sample County",
+        "coordinates": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                36.820326,
+                -1.329801
+              ],
+              [
+                36.82121,
+                -1.329801
+              ],
+              [
+                36.82121,
+                -1.328917
+              ],
+              [
+                36.820326,
+                -1.328917
+              ],
+              [
+                36.820326,
+                -1.329801
+              ]
+            ]
+          ]
+        },
+        "status": "disputed",
+        "encumbrances": [],
+        "owner_history": [
+          {
+            "name": "Joshua Miller",
+            "start_date": "2016-01-03",
+            "end_date": "2021-01-01"
+          },
+          {
+            "name": "Lisa Harris",
+            "start_date": "2014-01-02",
+            "end_date": "2016-01-02"
+          }
+        ],
+        "dispute_details": {
+          "claimants": [
+            "Sandra Smith",
+            "David Moore"
+          ],
+          "dispute_type": "ownership",
+          "filed_date": "2024-06-27",
+          "case_number": "DISP-2024-1009"
+        }
+      },
+      "claims": {
+        "claimed_owner": "Joshua Hernandez",
+        "claimed_area_sqm": 13214.5,
+        "area_discrepancy_percent": 37.22
+      },
+      "expected_issues": [
+        "active_dispute",
+        "owner_mismatch",
+        "major_area_discrepancy"
+      ],
+      "deed_text": "\nDEED OF PROPERTY\n\n================================================================================\n\nREGISTRATION NUMBER: PLT-2025-010\nDATE OF REGISTRATION: November 30, 2025\n\n================================================================================\n\nPROPERTY DESCRIPTION\n\nThis deed certifies the ownership of the following described property:\n\nPARCEL IDENTIFICATION: PLT-2025-010\n\nPROPERTY TYPE: COMMERCIAL\n\nOWNER: Joshua Hernandez\n\nLOCATION: 641 Hill Street, Sample County\n\nAREA: 13214.50 square meters (3.2654 acres)\n\nBOUNDARY COORDINATES (WGS84):\n    Point 1: Latitude 36.820326, Longitude -1.329801\n    Point 2: Latitude 36.821210, Longitude -1.329801\n    Point 3: Latitude 36.821210, Longitude -1.328917\n    Point 4: Latitude 36.820326, Longitude -1.328917\n\n================================================================================\n\nOWNERSHIP DECLARATION\n\nThe undersigned hereby declares that the above-described property is registered\nin the name of Joshua Hernandez as the sole and lawful owner, with all rights,\nprivileges, and appurtenances thereunto belonging.\n\nThis deed is executed in accordance with the Land Registration Act and\nsupersedes all previous registrations for the above-described parcel.\n\n================================================================================\n\nWITNESS AND SEAL\n\nRegistrar of Lands: _______________________\n\nDate: November 30, 2025\n\nOfficial Seal: [SEAL]\n\n================================================================================\n",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.820326,
+              -1.329801
+            ],
+            [
+              36.82121,
+              -1.329801
+            ],
+            [
+              36.82121,
+              -1.328917
+            ],
+            [
+              36.820326,
+              -1.328917
+            ],
+            [
+              36.820326,
+              -1.329801
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

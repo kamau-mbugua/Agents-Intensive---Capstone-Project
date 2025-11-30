@@ -1,0 +1,64 @@
+{
+  "name": "TerraProof Evaluation Configuration",
+  "version": "1.0.0",
+  "description": "Pass/fail thresholds and settings for TerraProof agent evaluation",
+  "criteria": {
+    "response_match_score": 0.75,
+    "tool_trajectory_avg_score": 0.9
+  },
+  "settings": {
+    "timeout_seconds": 120,
+    "max_retries": 2,
+    "parallel_execution": false,
+    "stop_on_first_failure": false,
+    "detailed_logging": true
+  },
+  "risk_level_thresholds": {
+    "CLEAR": {
+      "min_confidence": 0.85,
+      "response_match_score": 0.8,
+      "tool_trajectory_avg_score": 0.95
+    },
+    "LOW_RISK": {
+      "min_confidence": 0.70,
+      "response_match_score": 0.75,
+      "tool_trajectory_avg_score": 0.9
+    },
+    "MEDIUM_RISK": {
+      "min_confidence": 0.55,
+      "response_match_score": 0.7,
+      "tool_trajectory_avg_score": 0.85
+    },
+    "HIGH_RISK": {
+      "min_confidence": 0.40,
+      "response_match_score": 0.7,
+      "tool_trajectory_avg_score": 0.85
+    },
+    "CRITICAL": {
+      "min_confidence": 0.20,
+      "response_match_score": 0.65,
+      "tool_trajectory_avg_score": 0.8
+    }
+  },
+  "test_categories": {
+    "unit": {
+      "description": "Individual tool tests",
+      "weight": 0.3
+    },
+    "integration": {
+      "description": "Agent pipeline integration tests",
+      "weight": 0.4
+    },
+    "e2e": {
+      "description": "End-to-end case processing tests",
+      "weight": 0.3
+    }
+  },
+  "reporting": {
+    "format": "json",
+    "include_timestamps": true,
+    "include_tool_traces": true,
+    "group_by_risk_level": true,
+    "output_file": "evaluation_results.json"
+  }
+}

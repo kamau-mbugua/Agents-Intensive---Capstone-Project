@@ -1,0 +1,65 @@
+{
+  "case_id": "CASE-parcel PLT-2024-00187432-20251130131406",
+  "saved_at": "2025-11-30T13:14:06.993781",
+  "memory": {
+    "case_id": "CASE-parcel PLT-2024-00187432-20251130131406",
+    "parcel_id": "parcel PLT-2024-00187432",
+    "registry": {
+      "status": "success",
+      "data": {
+        "found": false,
+        "record": null,
+        "match_type": null,
+        "searched_id": "PARCEL PLT-2024-00187432",
+        "registry_size": 10
+      },
+      "message": "No exact match found for parcel parcel PLT-2024-00187432"
+    },
+    "ocr": null,
+    "gis": null,
+    "conflicts": null,
+    "score": {
+      "status": "success",
+      "risk_level": "LOW_RISK",
+      "confidence": 0.75,
+      "factors": {
+        "registry_match": {
+          "value": false,
+          "score": 0.0,
+          "weight": 0.25,
+          "contribution": 0.0
+        },
+        "boundary_valid": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "no_conflicts": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "deed_verified": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "owner_match": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        }
+      },
+      "issues": [
+        "registry_match"
+      ],
+      "message": "Issues detected: registry_match. Minor issues requiring attention.",
+      "timestamp": "2025-11-30T13:14:06.993497"
+    },
+    "timestamp": "2025-11-30T13:14:06.993554"
+  }
+}

@@ -1,0 +1,52 @@
+
+DEED OF PROPERTY
+
+================================================================================
+
+REGISTRATION NUMBER: PLT-2025-003
+DATE OF REGISTRATION: November 30, 2025
+
+================================================================================
+
+PROPERTY DESCRIPTION
+
+This deed certifies the ownership of the following described property:
+
+PARCEL IDENTIFICATION: PLT-2025-003
+
+PROPERTY TYPE: INDUSTRIAL
+
+OWNER: Emily Miller
+
+LOCATION: 604 Lake Drive, Sample County
+
+AREA: 7728.16 square meters (1.9097 acres)
+
+BOUNDARY COORDINATES (WGS84):
+    Point 1: Latitude 36.839737, Longitude -1.298444
+    Point 2: Latitude 36.840528, Longitude -1.298444
+    Point 3: Latitude 36.840528, Longitude -1.297652
+    Point 4: Latitude 36.839737, Longitude -1.297652
+
+================================================================================
+
+OWNERSHIP DECLARATION
+
+The undersigned hereby declares that the above-described property is registered
+in the name of Emily Miller as the sole and lawful owner, with all rights,
+privileges, and appurtenances thereunto belonging.
+
+This deed is executed in accordance with the Land Registration Act and
+supersedes all previous registrations for the above-described parcel.
+
+================================================================================
+
+WITNESS AND SEAL
+
+Registrar of Lands: _______________________
+
+Date: November 30, 2025
+
+Official Seal: [SEAL]
+
+================================================================================

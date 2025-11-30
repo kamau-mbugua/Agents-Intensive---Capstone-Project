@@ -1,0 +1,63 @@
+{
+  "case_id": "CASE-PLT-2025-006-20251130125049",
+  "saved_at": "2025-11-30T12:50:49.740974",
+  "memory": {
+    "case_id": "CASE-PLT-2025-006-20251130125049",
+    "parcel_id": "PLT-2025-006",
+    "registry": {
+      "status": "success",
+      "data": {
+        "found": false,
+        "record": null,
+        "match_type": null,
+        "searched_id": "PLT-2025-006",
+        "registry_size": 10
+      },
+      "message": "No exact match found for parcel PLT-2025-006"
+    },
+    "ocr": null,
+    "gis": null,
+    "conflicts": null,
+    "score": {
+      "status": "success",
+      "risk_level": "CLEAR",
+      "confidence": 1.0,
+      "factors": {
+        "registry_match": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.25,
+          "contribution": 0.25
+        },
+        "boundary_valid": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "no_conflicts": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "deed_verified": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "owner_match": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        }
+      },
+      "issues": [],
+      "message": "All evidence factors positive. No significant issues detected.",
+      "timestamp": "2025-11-30T12:50:49.740662"
+    },
+    "timestamp": "2025-11-30T12:50:49.740675"
+  }
+}

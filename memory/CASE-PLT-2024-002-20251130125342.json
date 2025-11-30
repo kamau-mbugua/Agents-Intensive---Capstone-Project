@@ -1,0 +1,101 @@
+{
+  "case_id": "CASE-PLT-2024-002-20251130125342",
+  "saved_at": "2025-11-30T12:53:43.747974",
+  "memory": {
+    "case_id": "CASE-PLT-2024-002-20251130125342",
+    "parcel_id": "PLT-2024-002",
+    "registry": {
+      "status": "success",
+      "data": {
+        "found": true,
+        "record": {
+          "parcel_id": "PLT-2024-002",
+          "owner": "Mary Johnson",
+          "area_sqm": 8500.0,
+          "area_acres": 2.1003,
+          "registration_date": "2024-05-20",
+          "property_type": "agricultural",
+          "address": "456 Farm Road, Sample County",
+          "coordinates": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  36.823,
+                  -1.292
+                ],
+                [
+                  36.825,
+                  -1.292
+                ],
+                [
+                  36.825,
+                  -1.294
+                ],
+                [
+                  36.823,
+                  -1.294
+                ],
+                [
+                  36.823,
+                  -1.292
+                ]
+              ]
+            ]
+          },
+          "status": "active",
+          "encumbrances": [
+            "Agricultural easement"
+          ],
+          "owner_history": []
+        },
+        "match_type": "exact"
+      },
+      "message": "Found exact match for parcel PLT-2024-002"
+    },
+    "ocr": null,
+    "gis": null,
+    "conflicts": null,
+    "score": {
+      "status": "success",
+      "risk_level": "CLEAR",
+      "confidence": 1.0,
+      "factors": {
+        "registry_match": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.25,
+          "contribution": 0.25
+        },
+        "boundary_valid": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "no_conflicts": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "deed_verified": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.2,
+          "contribution": 0.2
+        },
+        "owner_match": {
+          "value": true,
+          "score": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15
+        }
+      },
+      "issues": [],
+      "message": "All evidence factors positive. No significant issues detected.",
+      "timestamp": "2025-11-30T12:53:43.747759"
+    },
+    "timestamp": "2025-11-30T12:53:43.747787"
+  }
+}

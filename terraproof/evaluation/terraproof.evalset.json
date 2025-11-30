@@ -1,0 +1,391 @@
+{
+  "eval_set_id": "terraproof_forensic_suite",
+  "description": "Comprehensive evaluation suite for TerraProof property forensic system",
+  "version": "1.0.0",
+  "eval_cases": [
+    {
+      "eval_id": "test_clear_title_simple",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Process parcel PLT-2024-001 for title verification"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Parcel PLT-2024-001 has been verified. Verdict: CLEAR with 95% confidence. No conflicts detected."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-001"}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["integration", "happy_path"]
+      }
+    },
+    {
+      "eval_id": "test_clear_title_with_deed",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Verify deed for parcel PLT-2024-002 with owner John Smith, transferred 2024-01-15"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Deed verification complete for PLT-2024-002. Owner: John Smith. Transfer date confirmed. Verdict: CLEAR with 92% confidence."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "extract_text_from_deed", "args": {}},
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-002"}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["integration", "deed_verification"]
+      }
+    },
+    {
+      "eval_id": "test_low_risk_minor_discrepancy",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Check parcel PLT-2024-003 which has a minor boundary description mismatch"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Parcel PLT-2024-003 analyzed. Minor discrepancy detected in boundary description. Verdict: LOW_RISK with 85% confidence. Recommended: Review legal description."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-003"}},
+              {"name": "validate_polygon", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "LOW_RISK",
+        "tags": ["integration", "boundary_check"]
+      }
+    },
+    {
+      "eval_id": "test_low_risk_historical_note",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Analyze parcel PLT-2024-004 with historical easement notation"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Analysis complete for PLT-2024-004. Historical easement notation found from 1985. Verdict: LOW_RISK with 82% confidence. Easement does not affect current ownership."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-004"}},
+              {"name": "extract_text_from_deed", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "LOW_RISK",
+        "tags": ["integration", "historical_records"]
+      }
+    },
+    {
+      "eval_id": "test_medium_risk_owner_mismatch",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Investigate parcel PLT-2024-005 where deed owner differs from registry"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Investigation of PLT-2024-005 reveals owner mismatch. Deed shows: Jane Doe. Registry shows: John Doe. Verdict: MEDIUM_RISK with 70% confidence. Legal review required."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-005"}},
+              {"name": "extract_text_from_deed", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "MEDIUM_RISK",
+        "tags": ["integration", "owner_verification"]
+      }
+    },
+    {
+      "eval_id": "test_medium_risk_boundary_ambiguity",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Process parcel PLT-2024-006 with ambiguous boundary markers"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Parcel PLT-2024-006 has ambiguous boundary markers. GIS analysis shows potential overlap zone of 15 sq meters. Verdict: MEDIUM_RISK with 68% confidence. Survey recommended."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-006"}},
+              {"name": "validate_polygon", "args": {}},
+              {"name": "check_boundary_conflicts", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "MEDIUM_RISK",
+        "tags": ["integration", "boundary_ambiguity"]
+      }
+    },
+    {
+      "eval_id": "test_high_risk_boundary_overlap",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Analyze parcel PLT-2024-007 which overlaps with neighboring property"}]
+          },
+          "final_response": {
+            "parts": [{"text": "ALERT: Parcel PLT-2024-007 has confirmed boundary overlap with PLT-2024-008. Overlap area: 45 sq meters. Verdict: HIGH_RISK with 55% confidence. Immediate legal action recommended."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-007"}},
+              {"name": "validate_polygon", "args": {}},
+              {"name": "check_boundary_conflicts", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "HIGH_RISK",
+        "tags": ["integration", "boundary_conflict"]
+      }
+    },
+    {
+      "eval_id": "test_high_risk_multiple_claims",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Check parcel PLT-2024-008 with multiple ownership claims"}]
+          },
+          "final_response": {
+            "parts": [{"text": "ALERT: Parcel PLT-2024-008 has multiple conflicting ownership claims. Claims from: Smith Family Trust, Johnson Estate, City Development Corp. Verdict: HIGH_RISK with 45% confidence. Title dispute requires resolution."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-008"}},
+              {"name": "extract_text_from_deed", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "HIGH_RISK",
+        "tags": ["integration", "multiple_claims"]
+      }
+    },
+    {
+      "eval_id": "test_critical_fraudulent_deed",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Investigate parcel PLT-2024-009 with suspected fraudulent documentation"}]
+          },
+          "final_response": {
+            "parts": [{"text": "CRITICAL ALERT: Parcel PLT-2024-009 shows signs of document fraud. Signature mismatch detected. Notarization date inconsistent. Transfer chain broken. Verdict: CRITICAL with 25% confidence. Recommend fraud investigation and title freeze."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-009"}},
+              {"name": "extract_text_from_deed", "args": {}},
+              {"name": "validate_polygon", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}},
+              {"name": "generate_evidence_summary", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CRITICAL",
+        "tags": ["integration", "fraud_detection"]
+      }
+    },
+    {
+      "eval_id": "test_critical_encroachment",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Process parcel PLT-2024-010 with major encroachment on public land"}]
+          },
+          "final_response": {
+            "parts": [{"text": "CRITICAL ALERT: Parcel PLT-2024-010 shows major encroachment onto public land. Encroachment area: 200 sq meters into protected wetland zone. Verdict: CRITICAL with 20% confidence. Government notification required. Potential removal order."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-010"}},
+              {"name": "validate_polygon", "args": {}},
+              {"name": "check_boundary_conflicts", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}},
+              {"name": "generate_evidence_summary", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CRITICAL",
+        "tags": ["integration", "encroachment"]
+      }
+    },
+    {
+      "eval_id": "test_ocr_extraction_clean",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Extract text from deed document for parcel PLT-2024-011"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Deed extraction complete. Identified: Parcel ID PLT-2024-011, Owner: Robert Johnson, Legal Description: Lot 15 Block 7 Riverside Addition, Transfer Date: 2023-06-20."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "extract_text_from_deed", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["unit", "ocr"]
+      }
+    },
+    {
+      "eval_id": "test_polygon_validation_valid",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Validate the boundary polygon for parcel PLT-2024-012"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Polygon validation complete for PLT-2024-012. Geometry is valid. Area: 2,500 sq meters. Perimeter: 200 meters. No self-intersections detected."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "validate_polygon", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["unit", "gis"]
+      }
+    },
+    {
+      "eval_id": "test_registry_lookup_success",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Look up registry information for parcel PLT-2024-013"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Registry lookup successful. Parcel PLT-2024-013: Owner: Sarah Williams, Address: 456 Oak Lane, Zoning: Residential, Last Transfer: 2022-03-15."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-013"}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["unit", "registry"]
+      }
+    },
+    {
+      "eval_id": "test_registry_lookup_not_found",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Look up parcel UNKNOWN-999 in the registry"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Registry lookup failed. Parcel UNKNOWN-999 not found in the registry database. This may indicate an unregistered parcel or incorrect parcel ID."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "UNKNOWN-999"}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "HIGH_RISK",
+        "tags": ["unit", "registry", "error_handling"]
+      }
+    },
+    {
+      "eval_id": "test_conflict_check_no_neighbors",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Check for boundary conflicts for isolated parcel PLT-2024-014"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Boundary conflict check complete for PLT-2024-014. No neighboring parcels within buffer zone. No conflicts detected."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-014"}},
+              {"name": "check_boundary_conflicts", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["unit", "gis", "boundary"]
+      }
+    },
+    {
+      "eval_id": "test_full_pipeline_with_memory",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Run complete forensic analysis for case CASE-FULL-001 on parcel PLT-2024-015"}]
+          },
+          "final_response": {
+            "parts": [{"text": "Complete forensic analysis for CASE-FULL-001:\n- Parcel: PLT-2024-015\n- OCR Extraction: Complete\n- Registry Verification: Confirmed\n- GIS Validation: Valid polygon\n- Conflict Check: No conflicts\n- Final Verdict: CLEAR with 94% confidence\nEvidence package saved to case memory."}]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "extract_text_from_deed", "args": {}},
+              {"name": "lookup_parcel", "args": {"parcel_id": "PLT-2024-015"}},
+              {"name": "validate_polygon", "args": {}},
+              {"name": "check_boundary_conflicts", "args": {}},
+              {"name": "calculate_conflict_score", "args": {}},
+              {"name": "generate_evidence_summary", "args": {}},
+              {"name": "save_case_memory", "args": {}}
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "risk_level": "CLEAR",
+        "tags": ["e2e", "full_pipeline"]
+      }
+    }
+  ]
+}

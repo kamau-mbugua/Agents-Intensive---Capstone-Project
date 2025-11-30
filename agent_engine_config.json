@@ -1,0 +1,155 @@
+{
+  "$schema": "https://raw.githubusercontent.com/google/adk-python/main/schemas/agent_engine_config.schema.json",
+  "name": "terraproof",
+  "displayName": "TerraProof Property Forensic System",
+  "description": "AI-powered property forensic and conflict-detection system for land title verification, boundary analysis, and fraud detection",
+  "version": "1.0.0",
+  "agent": {
+    "module": "terraproof",
+    "agent": "orchestrator_agent",
+    "modelId": "gemini-2.5-flash-lite",
+    "fallbackModelId": "gemini-1.5-flash"
+  },
+  "tools": {
+    "registry": {
+      "lookup_parcel": {
+        "description": "Look up parcel information in the land registry",
+        "parameters": {
+          "parcel_id": {
+            "type": "string",
+            "description": "The parcel identifier to look up"
+          }
+        }
+      }
+    },
+    "ocr": {
+      "extract_text_from_deed": {
+        "description": "Extract and parse text from deed documents",
+        "parameters": {
+          "deed_content": {
+            "type": "string",
+            "description": "The deed document content to parse"
+          }
+        }
+      }
+    },
+    "gis": {
+      "validate_polygon": {
+        "description": "Validate a GeoJSON polygon geometry",
+        "parameters": {
+          "geometry": {
+            "type": "object",
+            "description": "GeoJSON polygon object"
+          }
+        }
+      },
+      "check_boundary_conflicts": {
+        "description": "Check for boundary conflicts with neighboring parcels",
+        "parameters": {
+          "geometry": {
+            "type": "object",
+            "description": "GeoJSON polygon to check"
+          },
+          "neighbor_geometries": {
+            "type": "array",
+            "description": "List of neighboring polygon geometries"
+          }
+        }
+      }
+    },
+    "scoring": {
+      "calculate_conflict_score": {
+        "description": "Calculate risk score based on evidence",
+        "parameters": {
+          "evidence": {
+            "type": "object",
+            "description": "Evidence dictionary for scoring"
+          }
+        }
+      },
+      "generate_evidence_summary": {
+        "description": "Generate forensic evidence summary report",
+        "parameters": {
+          "case_data": {
+            "type": "object",
+            "description": "Case data to summarize"
+          }
+        }
+      }
+    }
+  },
+  "memory": {
+    "type": "file",
+    "directory": "memory",
+    "maxCases": 1000,
+    "retentionDays": 365
+  },
+  "observability": {
+    "logging": {
+      "level": "INFO",
+      "format": "forensic",
+      "logFile": "logs/terraproof.log"
+    },
+    "tracing": {
+      "enabled": true,
+      "plugin": "ForensicTracePlugin"
+    },
+    "metrics": {
+      "enabled": true,
+      "plugin": "MetricsPlugin"
+    }
+  },
+  "deployment": {
+    "platform": "vertex_ai",
+    "region": "us-central1",
+    "scaling": {
+      "minInstances": 1,
+      "maxInstances": 10,
+      "targetCpuUtilization": 0.7
+    },
+    "resources": {
+      "cpu": "2",
+      "memory": "4Gi"
+    },
+    "timeout": "300s",
+    "concurrency": 10
+  },
+  "authentication": {
+    "type": "service_account",
+    "audiences": ["terraproof-api"]
+  },
+  "rateLimit": {
+    "requestsPerMinute": 100,
+    "tokensPerMinute": 50000
+  },
+  "evaluation": {
+    "evalsetPath": "terraproof/evaluation/terraproof.evalset.json",
+    "configPath": "terraproof/evaluation/test_config.json",
+    "thresholds": {
+      "responseMatchScore": 0.75,
+      "toolTrajectoryScore": 0.9
+    }
+  },
+  "subAgents": [
+    {
+      "name": "ocr_agent",
+      "description": "Document OCR and text extraction specialist",
+      "tools": ["extract_text_from_deed"]
+    },
+    {
+      "name": "gis_agent",
+      "description": "Geographic validation and conflict detection",
+      "tools": ["validate_polygon", "check_boundary_conflicts"]
+    },
+    {
+      "name": "registry_agent",
+      "description": "Land registry lookup and verification",
+      "tools": ["lookup_parcel"]
+    },
+    {
+      "name": "scoring_agent",
+      "description": "Risk assessment and evidence aggregation",
+      "tools": ["calculate_conflict_score", "generate_evidence_summary"]
+    }
+  ]
+}
